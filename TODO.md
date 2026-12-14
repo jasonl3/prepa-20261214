@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant |ETU004666 | fait |aucune remarque |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |4958 4666 | fait |sans remarque |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |4958 4666 | fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée | 4666| fait |aucune table |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
