@@ -50,7 +50,7 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |4958 4666 | fait | |
 | [x] | Connexion à la base configurée et testée | 4666| fait |aucune table |
 | [x] | Répartition des tâches entre les deux membres du binôme |ETU004666 | fait | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin |ETU004666 ETU004958 | fait | |
 
 ## 1. Conception de la base de données
 
